@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/Taller6.Core.csproj": {}
+  },
+  "projects": {
+    "/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/Taller6.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/Taller6.Core.csproj",
+        "projectName": "Taller6.Core",
+        "projectPath": "/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/Taller6.Core.csproj",
+        "packagesPath": "/Users/cristianrengifo/.nuget/packages/",
+        "outputPath": "/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/cristianrengifo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

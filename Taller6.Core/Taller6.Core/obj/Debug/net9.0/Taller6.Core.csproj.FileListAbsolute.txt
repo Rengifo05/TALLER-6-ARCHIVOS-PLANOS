@@ -1,0 +1,12 @@
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/bin/Debug/net9.0/Taller6.Core.deps.json
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/bin/Debug/net9.0/Taller6.Core.dll
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/bin/Debug/net9.0/Taller6.Core.pdb
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.AssemblyInfoInputs.cache
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.AssemblyInfo.cs
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.csproj.CoreCompileInputs.cache
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.sourcelink.json
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.dll
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/refint/Taller6.Core.dll
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/Taller6.Core.pdb
+/Users/cristianrengifo/Desktop/Semestre-3/ESTRUCTURA_DE_DATOS Y LABORATORIO/Taller6.ArchivosPlanos/Taller6.Core/Taller6.Core/obj/Debug/net9.0/ref/Taller6.Core.dll
